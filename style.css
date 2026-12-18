@@ -53,3 +53,31 @@ img { height: auto; }
     transition-duration: .01ms !important;
   }
 }
+
+
+/* VEYRO 2026 portfolio upgrade */
+:root { --accent2: #d5d2ca; }
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(16,17,22,.88); backdrop-filter: blur(16px); border-bottom: 1px solid rgba(255,255,255,.055); }
+.home-hero { padding-top: 76px; padding-bottom: 60px; }
+.home-copy h1 { max-width: 760px; }
+.hero-intro { font-size: 14px; }
+.home-stats { margin-top: 8px; }
+.stat-item strong { letter-spacing: -.5px; }
+.focus-card { min-height: 230px; }
+.focus-card p { font-size: 11px; }
+.skill-category { transition: background .2s ease; }
+.skill-category:hover { background: rgba(255,255,255,.018); }
+.skill-pills span { border-radius: 2px; transition: border-color .2s ease, background .2s ease; }
+.skill-pills span:hover, .project-tags span:hover { border-color: #85837d; background: rgba(255,255,255,.035); }
+.project-feature, .project-row, .contact-form, .note-box { border-color: rgba(255,255,255,.11); }
+.project-row { transition: background .2s ease, padding-left .2s ease; }
+.project-row:hover { padding-left: 16px; }
+.project-row h3 { letter-spacing: -.2px; }
+.project-row p { font-size: 11px; }
+.page-hero { padding-top: 100px; }
+.eyebrow, .section-kicker, .project-index, .timeline-entry > div > span { letter-spacing: 1.5px; }
+.button { border-radius: 2px; }
+.contact-form input, .contact-form textarea { border-radius: 2px; }
+.contact-form input:focus, .contact-form textarea:focus { border-color: #c8c5bc; box-shadow: 0 0 0 3px rgba(200,197,188,.08); }
+.site-footer { margin-top: 8px; }
+@media (max-width: 700px) { .home-hero { padding-top: 52px; } .page-hero { padding-top: 72px; } .project-row:hover { padding-left: 0; } }
